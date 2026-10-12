@@ -22,23 +22,18 @@ export function Hero() {
           <div className="absolute left-0 top-0 md:block">
             <div className="w-[150px] sm:w-[180px] lg:w-[210px]">
               <Image
-                src="/images/117+HMCS-Canada-Seal-Modern.PNG.webp"
-                alt="HMCS Canada expedition seal"
-                width={210}
-                height={210}
-                className="drop-shadow-[0_10px_30px_rgba(0,0,0,0.18)]"
-              />
-            </div>
-          </div>
-
-          <div className="absolute right-0 top-0 w-[150px] sm:w-[180px] lg:w-[250px]">
-            <Image
               src="/images/BCEI.png"
               alt="HMCS Canada expedition seal"
               width={250}
               height={250}
               className="drop-shadow-[0_10px_30px_rgba(0,0,0,0.18)]"
             />
+
+            </div>
+          </div>
+
+          <div className="absolute right-0 top-0 w-[150px] sm:w-[180px] lg:w-[250px]">
+
           </div>
 
           <div className="absolute inset-x-0 bottom-6 max-w-[600px] px-2 top-auto bottom-0">

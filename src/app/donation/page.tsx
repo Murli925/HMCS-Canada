@@ -5,6 +5,7 @@ import { Star } from 'lucide-react'
 import { FullWidthImageText } from '@/components/common/FullWidthImageText'
 import FullWidthImageSlider from '@/components/common/FullWidthImageSlider'
 import { CTASection } from '@/components/common/CTASection'
+import { PageHero } from '@/components/common/PageHero'
 
 export const metadata: Metadata = {
   title: 'Donation | Make a Difference — HMCS Canada Expedition 2025 ',
@@ -15,6 +16,11 @@ export default function DonationPage() {
   return (
     <>
       <main>
+              <PageHero
+                title="Support Us"
+                image="/images/35.webp"
+                imageAlt="Support HMCS Canada expedition"
+              />
         <section className="py-[var(--section-spacing)] pb-0">
           <div className="mx-auto max-w-[var(--max-content-width)] px-6 sm:px-6 lg:px-8 text-center">
             <Button className='rounded-full' href="https://donate.rcgs.org/hmcs-canada-expedition">

@@ -16,7 +16,7 @@ export function Introduction() {
           reverse
           actions={
             <>
-              <Button href="/about" variant="secondary">Learn More</Button>
+              <Button href="/history-of-the-hmcs-canada" variant="secondary">Learn More</Button>
               <Button href="/support" variant="primary">Support the Expedition</Button>
             </>
           }

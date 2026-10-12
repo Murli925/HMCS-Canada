@@ -22,7 +22,7 @@ export function ExpeditionSection() {
 <p className='mb-2'>All results will be made freely available to museums, scientific institutions, universities, schools, media, and the public&mdash;honouring the service and sacrifice of those who have served in the Royal Canadian Navy.</p>
 <p className='mb-2'>This important expedition has been officially recognized as a <strong>Royal Canadian Geographical Society Flag Expedition</strong>, and an <strong>Explorers Club Flag Expedition</strong>&mdash;one of the highest honours of both organizations.</p>
             <div className="mt-8">
-              <Button href="/about" variant="primary">Learn More</Button>
+              <Button href="/history-of-the-hmcs-canada" variant="primary">Learn More</Button>
             </div>
           </div>
 
