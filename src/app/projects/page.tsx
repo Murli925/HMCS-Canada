@@ -6,7 +6,8 @@ import FullWidthCarousel from "@/components/common/FullWidthCarousel";
 import { ImageText } from "@/components/common/ImageText";
 import { Accordion } from "@/components/common/accordian";
 import { Gallery } from "@/components/common/Gallery";
-import { expeditionGallery, starboardGallery } from "@/data/hmcs-gallery";
+import { VideoGallery } from "@/components/common/VideoGallery";
+import { expeditionGallery, expeditionVideos, starboardGallery } from "@/data/hmcs-gallery";
 import { TwoColumnContent } from "@/components/common/TwoColumnContent";
 
 export const metadata: Metadata = {
@@ -350,11 +351,14 @@ export default function ProjectsPage() {
             <h2 className="text-4xl text-center font-normal text-[var(--color-foreground)] mb-7">
               Expedition Videos
             </h2>
+            
+            <VideoGallery items={expeditionVideos} columns={3} />
+            
           </div>
         </section>
 
         <section className="py-[var(--section-spacing)] bg-[var(--color-background-alternate)]">
-          <div className="mx-auto max-w-[var(--max-content-width)] px-6 sm:px-6 lg:px-8">
+           {/*<div className="mx-auto max-w-[var(--max-content-width)] px-6 sm:px-6 lg:px-8">
             <h2 className="text-4xl text-center font-normal text-[var(--color-foreground)] mb-7">
               Video Captions
             </h2>
@@ -430,8 +434,8 @@ export default function ProjectsPage() {
               during entry. Video credit: Joseph Frey / HMCS <em>Canada</em>
               Expedition 2025
             </p>
-          </div>
-          <div className="mx-auto pt-6 max-w-[var(--max-content-width)] px-6 sm:px-6 lg:px-8">
+          </div> */}
+          <div className="mx-auto pt-6 max-w-[var(--max-content-width)] px-6 sm:px-6 mb-4 lg:px-8">
             <h2 className="text-4xl text-center font-normal text-[var(--color-foreground)] my-7">
               Development of the 3D Photogrammetry Model
             </h2>
@@ -439,19 +443,6 @@ export default function ProjectsPage() {
             <Gallery items={starboardGallery} columns={4} aspectRatio="5 / 4" />
           </div>
         </section>
-        <div className="relative mt-8 overflow-hidden rounded-[var(--radius)] border border-[var(--color-border)] bg-[#dfe5ea] shadow-[var(--shadow-soft)]">
-          <div className="relative aspect-video w-full overflow-hidden">
-            <video
-              src="/videos/history_1080p.mp4"
-              autoPlay
-              muted
-              loop
-              preload="metadata"
-              className="absolute inset-0 h-full w-full object-cover"
-            />
-          </div>
-        </div>
-
         <section className="py-[var(--section-spacing)]">
           <div className="mx-auto max-w-[var(--max-content-width)] px-6 sm:px-6 lg:px-8">
             <ImageText
@@ -771,7 +762,7 @@ export default function ProjectsPage() {
                             <em>Canada</em>
                           </strong>
                           {
-                            ". The segment explored the remarkable history of Canada&rsquo;s first purpose-built armed government vessel, from her service as the Royal Canadian Navy&rsquo;s second flagship and survival of the Halifax Explosion to her final voyage and sinking in the Florida Keys on 2 July 1926. The feature also highlighted the achievements of the "
+                            ". The segment explored the remarkable history of Canada's first purpose-built armed government vessel, from her service as the Royal Canadian Navy's second flagship and survival of the Halifax Explosion to her final voyage and sinking in the Florida Keys on 2 July 1926. The feature also highlighted the achievements of the "
                           }
                           <strong>
                             HMCS <em>Canada</em> Expedition 2025
@@ -783,7 +774,7 @@ export default function ProjectsPage() {
                             Florida Keys National Marine Sanctuary
                           </strong>
                           {
-                            ". The interview was broadcast nationally on CBC News Network&rsquo;s morning programming and helped introduce the expedition and its scientific, archaeological, ecological, and historical significance to a Canada-wide audience."
+                            ". The interview was broadcast nationally on CBC News Network's morning programming and helped introduce the expedition and its scientific, archaeological, ecological, and historical significance to a Canada-wide audience."
                           }
                         </p>
                         <p>
@@ -817,19 +808,19 @@ export default function ProjectsPage() {
                             HMCS <em>Canada</em>
                           </strong>
                           {
-                            ", Canada&rsquo;s first purpose-built armed government vessel, and the results of the HMCS Canada Expedition 2025, which completed the first comprehensive 3D photogrammetric survey of the wreck in the Florida Keys National Marine Sanctuary (FKNMS)."
+                            ", Canada's first purpose-built armed government vessel, and the results of the HMCS Canada Expedition 2025, which completed the first comprehensive 3D photogrammetric survey of the wreck in the Florida Keys National Marine Sanctuary (FKNMS)."
                           }
                         </p>
 
                         <p className="mt-3">
-                          The interview explored the vessel&rsquo;s evolution from
+                          The interview explored the vessel’s evolution from
                           government patrol ship to the Royal Canadian Navy’s
                           second flagship and survivor of the Halifax Explosion,
                           as well as the challenges of documenting a historic
                           wreck site at a depth of 70 metres (235 feet). Topics
                           included underwater photogrammetry, expedition
                           planning and execution, and the role of exploration in
-                          preserving and interpreting Canada&rsquo;s maritime heritage
+                          preserving and interpreting Canada’s maritime heritage
                           for future generations, along with the expedition’s
                           contribution to the marine archaeology and ecology of
                           the FKNMS.
@@ -837,9 +828,9 @@ export default function ProjectsPage() {
 
                         <p className="mt-3">
                           Hosted by David McGuffin, Fellow of The Royal Canadian
-                          Geographical Society and host of{" "}
+                          Geographical Society and host of 
                           <strong>
-                            <em>Explore: A Canadian Geographic Podcast</em>
+                            <em> Explore: A Canadian Geographic Podcast</em>
                           </strong>
                           .
                         </p>

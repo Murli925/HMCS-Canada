@@ -9,7 +9,7 @@ export const navigation: NavItem[] = [
   { label: 'Expedition Objectives', href: '/about' },
   { label: 'Our Team', href: '/our-team' },
   { label: 'Partners', href: '/partners' },
-  { label: 'Projects', href: '/projects' },
+  { label: 'Results', href: '/projects' },
   { label: 'Blogs', href: '/blogs' },
   { label: 'Contact', href: '/contact' },
   { label: 'Support Us', href: '/donation' },

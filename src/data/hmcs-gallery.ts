@@ -4,6 +4,60 @@ export type GalleryItem = {
   caption: string;
 };
 
+export type VideoGalleryItem = {
+  src: string;
+  title: string;
+  caption?: string;
+  poster?: string;
+  credit?: string;
+  autoPlay?: boolean;
+};
+
+export const expeditionVideos: VideoGalleryItem[] = [
+  {
+    src: '/videos/project-video/01-camera-sled-bow-deck.mp4',
+    title: '',
+    caption: 'Photogrammetry specialist and expedition diver Roger Lacasse deploys a camera-and-lighting sled to document the bow and deck of HMCS Canada. Video credit: Ewan Anderson / HMCS Canada Expedition 2025',
+    poster: '',
+  },
+    {
+    src: '/videos/project-video/02-first-motion-footage.mp4',
+    title: '',
+    caption: 'Likely the first motion footage ever recorded of HMCS Canada in its more than century-long history. The video documents key identifying features, including the distinctive curved bow, collapsed bridge, upper hull and stern remains, and deck areas once planked in wood and now lost to marine wood-boring organisms. Invasive lionfish are visible, illustrating how this historic First World War–era warship has become part of a modern marine ecosystem. Video credit: Ewan Anderson / HMCS CanadaExpedition 2025',
+    poster: '',
+  },
+      {
+    src: '/videos/project-video/03-port-propeller-drive-shaft.mp4',
+    title: '',
+    caption: 'The remaining port-side propeller and drive shaft of HMCS Canada. This propeller represents what the starboard propeller would have looked like prior to its complete loss, documented in the following video. Notably, two of the port propeller’s four blades have been cleanly sheared off, suggesting a high-energy failure event. Video credit: Jason Cook / HMCS Canada Expedition 2025',
+    poster: '',
+  },
+        {
+    src: '/videos/project-video/04-starboard-propeller-absent.mp4',
+    title: '',
+    caption: 'Motion footage of the starboard side of HMCS Canada where the starboard propeller and drive shaft are entirely absent. When contrasted with the surviving port-side assembly documented in Video 39, the loss highlights a pronounced asymmetry in the wreck’s propulsion remains. The cause and timing of this damage remain undetermined. Video credit: Jason Cook / HMCS CanadaExpedition 2025',
+    poster: '',
+  },
+  {
+    src: '/videos/project-video/05-spare-propellers-debris-field.mp4',
+    title: '',
+    caption: 'Motion footage of two completely intact spare propellers resting within the debris field of HMCS Canada. These spare propellers likely slid off the deck as the ship sank and were not part of the installed propulsion system. Their pristine condition provides a clear reference for how the ship’s port and starboard propellers would have appeared when originally fitted. Video credit: Jason Cook / HMCS Canada Expedition 2025',
+    poster: '',
+  },
+    {
+    src: '/videos/project-video/06-divers-preparing-to-enter-water.mp4',
+    title: '',
+    caption: 'A 2½-minute sequence documenting expedition divers Guy Shockey and Rob DeProy preparing to enter the water with full technical diving equipment, including Diver Propulsion Vehicles (DPVs), a camera sled, and multiple breathing-gas cylinders. The footage follows the divers from final checks through water entry and submergence, illustrating the logistical complexity of deploying technical divers for deep wreck documentation. Video credit: Joseph Frey / HMCS CanadaExpedition 2025',
+    poster: '',
+  },
+      {
+    src: '/videos/project-video/07-diver-deployment-from-stern.mp4',
+    title: '',
+    caption: 'This sequence documents the controlled deployment of our photogrammetry specialist Roger Lacasse from the stern of Pisces under pitching sea conditions encountered on three of the four operational days. The footage highlights the risks associated with launching a fully equipped technical diver—carrying approximately 136 kilograms (300 pounds) of equipment—while the vessel is in motion. Effective crew coordination, timing, and physical support are critical to reducing the risk of knee and lower-limb injuries during entry. Video credit: Joseph Frey / HMCS CanadaExpedition 2025',
+    poster: '',
+  },
+];
+
 export const expeditionGallery: GalleryItem[] = [
   {
     src: '/images/gallery/DSC05651.jpg',
