@@ -1697,9 +1697,18 @@ export default function ProjectsPage() {
                     data-aos="slide-up"
                     data-aos-duration="700"
                   />
+                    <div className="relative aspect-video w-full overflow-hidden">
+    <video
+      src="/videos/Listen to Joseph Frey, Expedition Lead, talk about the expedition.mp4"
+      poster="/images/poster-home-video.jpg"
+      controls
+      preload="metadata"
+      className="absolute inset-0 h-full w-full object-cover"
+    />
+  </div>
                   <p className="!text-bold text-center mt-6">
-                    Selected International Coverage of the 2016 NOAA Battle of
-                    the Atlantic Expedition
+                    <b>Selected International Coverage of the 2016 NOAA Battle of
+                    the Atlantic Expedition</b>
                   </p>
 
                   <div className="grid grid-cols-1 gap-4 py-6 md:grid-cols-2 lg:grid-cols-2 items-stretch">
