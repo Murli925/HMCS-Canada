@@ -84,7 +84,7 @@ a {
   letter-spacing: -0.01em;
 }
 
-.banner-title {
+.banner-title, .blog-title a {
   font-family: var(--font-display);
   line-height: 1.1;
   text-align: left;

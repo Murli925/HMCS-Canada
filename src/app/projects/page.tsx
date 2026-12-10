@@ -1687,20 +1687,11 @@ export default function ProjectsPage() {
               }
               right={
                 <>
-                  <Image
-                    src="/videos/protecting-nation-poster.jpg"
-                    alt="Food Convoy poster"
-                    width={200}
-                    height={300}
-                    className="w-full object-cover"
-                    sizes="(max-width: 1024px) 100vw, 20vw"
-                    data-aos="slide-up"
-                    data-aos-duration="700"
-                  />
+                  
                     <div className="relative aspect-video w-full overflow-hidden">
     <video
-      src="/videos/Listen to Joseph Frey, Expedition Lead, talk about the expedition.mp4"
-      poster="/images/poster-home-video.jpg"
+      src="/videos/08-protecting-our-nations-wwii-battlefield-1.mp4"
+      poster="/videos/protecting-nation-poster.jpg"
       controls
       preload="metadata"
       className="absolute inset-0 h-full w-full object-cover"

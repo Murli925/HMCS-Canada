@@ -22,7 +22,7 @@ export function BlogCard({ post }: { post: BlogPost }) {
           <span aria-hidden="true">·</span>
           <time dateTime={post.date}>{formatBlogDate(post.date)}</time>
         </div>
-        <h2 className="mb-3 text-2xl leading-tight text-[var(--color-foreground)]">
+        <h2 className="blog-title mb-3 text-2xl leading-tight text-[var(--color-foreground)]">
           <Link href={`/blogs/${post.slug}`} className="hover:text-[var(--color-accent)]">
             {post.title}
           </Link>

@@ -43,7 +43,7 @@ export default function BlogsPage() {
                   <span aria-hidden="true">·</span>
                   <time dateTime={featuredPost.date}>{formatBlogDate(featuredPost.date)}</time>
                 </div>
-                <h2 className="mb-5 text-3xl leading-tight text-[var(--color-foreground)] sm:text-4xl">
+                <h2 className="blog-title mb-5 text-3xl leading-tight text-[var(--color-foreground)] sm:text-4xl">
                   <Link href={`/blogs/${featuredPost.slug}`} className="hover:text-[var(--color-accent)]">
                     {featuredPost.title}
                   </Link>

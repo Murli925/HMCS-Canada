@@ -318,7 +318,7 @@ export const posts: BlogPost[] = [
   <figure className="my-10">
     <div className="relative aspect-[16/9] w-full overflow-hidden rounded-lg">
       <img
-        src="https://images.squarespace-cdn.com/content/v1/67607e2344028b39652e86a2/0ff266b1-98ea-4e2b-ad36-8222131c3c32/Image+4+Second-sled-table.jpg"
+        src="/images/Image+4+Second-sled-table.jpg"
         alt="Photogrammetry sled prototype"
         className="h-full w-full object-cover"
         loading="lazy"
@@ -332,7 +332,7 @@ export const posts: BlogPost[] = [
   <figure className="my-10">
     <div className="relative aspect-[16/9] w-full overflow-hidden rounded-lg">
       <img
-        src="https://images.squarespace-cdn.com/content/v1/67607e2344028b39652e86a2/b8f7b80f-8d3c-49c7-b121-78b47dd0f585/Image+5+Second-sled-DPV.jpg"
+        src="/images/Image+5+Second-sled-DPV.jpg"
         alt="Photogrammetry sled prototype mounted on a DPV"
         className="h-full w-full object-cover"
         loading="lazy"
@@ -376,15 +376,21 @@ export const posts: BlogPost[] = [
     diving limits.
   </p>
 
-  {/* Add the video source URL to display the test-run video. */}
-  <figure className="my-10">
-    <div className="relative aspect-video w-full overflow-hidden rounded-lg bg-[var(--color-border)]">
-      {/* Replace with the supplied video URL when available. */}
-    </div>
-    <figcaption className="mt-3 text-sm font-semibold leading-6 text-[var(--color-foreground)]">
-      Guy Shockey driving the photogrammetry sled on a test run
-    </figcaption>
-  </figure>
+                      <div className="relative aspect-video w-full overflow-hidden">
+    <video
+      src="/videos/09-dpv-photogrammetry-sled-blog.mp4"
+      poster=""
+      controls
+      preload="metadata"
+      className="absolute inset-0 h-full w-full object-cover"
+    />
+  </div>
+ 
+  <p className="mt-4">
+    <b>Guy Shockey driving the photogrammetry sled on a test run</b>
+  </p>
+
+
 </div>
     `,
   },

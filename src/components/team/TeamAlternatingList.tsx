@@ -3,15 +3,10 @@ import { teamMembers } from '@/data/team'
 
 function RichTextParagraphs({ html }: { html: string }) {
   return (
-    <div className="mt-5 space-y-4 text-base leading-7 text-[var(--color-body)] sm:text-lg">
-      {html.split('\n\n').filter(Boolean).map((paragraph, index) => (
-        <p
-          key={index}
-          className="text-lg"
-          dangerouslySetInnerHTML={{ __html: paragraph }}
-        />
-      ))}
-    </div>
+    <div
+      className="mt-5 space-y-4 text-base leading-7 text-[var(--color-body)] sm:text-lg"
+      dangerouslySetInnerHTML={{ __html: html }}
+    />
   )
 }
 

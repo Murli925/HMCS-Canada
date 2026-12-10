@@ -40,7 +40,7 @@ export default async function BlogPostPage({ params }: Props) {
             <span className="inline-flex items-center gap-2"><Clock3 size={15} aria-hidden="true" />{post.readTime} min read</span>
           </div>
 <div
-  className="blog-content max-w-3xl text-lg leading-8 text-[var(--color-foreground)]"
+  className="blog-content max-w-5xl text-lg leading-8 text-[var(--color-foreground)]"
   dangerouslySetInnerHTML={{ __html: post.content.replaceAll('className=', 'class=') }}
 />
           <Link href="/blogs" className="mt-12 inline-flex items-center gap-2 font-medium text-[var(--color-foreground)] hover:text-[var(--color-accent)]">

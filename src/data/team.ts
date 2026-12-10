@@ -16,8 +16,8 @@ export const teamMembers: TeamMember[] = [
       "name": "Joseph Frey",
       "credentials": "CD, FRCGS, FI’02",
       "role": "Expedition Lead",
-      "image": "/images/Galapagos+Penguin+Isla+Bartolome.jpg",
-      "homepageImage": "/team/joseph-frey-homepage.jpg",
+      "image": "/team/Frey-Greenland2023.JPG",
+      "homepageImage": "/team/Frey-Greenland2023.JPG",
       "shortBio": "An accomplished explorer and science writer with decades of scuba diving experience, ranging from a sunken Roman harbour in the Mediterranean to shipwrecks in the Great Lakes.",
       "bio": "<p class='mb-3 text-lg'>Joseph Frey, Expedition Lead, is an accomplished explorer and science writer with decades of scuba diving experience, ranging from a sunken Roman harbour in the Mediterranean to shipwrecks in the Great Lakes. His expertise includes participation in significant marine archaeology expeditions such as the discovery of HMS <em>Erebus</em> and as a science writer on NOAA&rsquo;s survey of German submarine <em>U-576</em>. In the Florida Keys, he contributed as a diver and science writer to the U.S. National Park Service&rsquo;s search for the Spanish slave ship <em>Guerrero</em> and documented dives on <em>Nuestra Se&ntilde;ora de Atocha-</em>related sites. He has also reported on the Parks Canada magnetometer survey of USS <em>Scourge</em> in Lake Ontario and participated in manned dives with the Royal Canadian Navy&rsquo;s <em>SDL-1</em> submersible.</p><p class='mb-3 text-lg'>A Fellow and Vice-President of the Royal Canadian Geographical Society, Joseph also served as Vice-President and Director of The Explorers Club, New York City.</p><p class='mb-3 text-lg'>Prior to retiring he was a serving officer with the Royal Canadian Navy. He has been published in <em>TIME</em>, <em>The Globe and Mail</em>, <em>National Post</em>, <em>Geographical</em>, <em>Canadian Geographic</em>, and other major publications, and has contributed to five books on polar sciences and history, including the Canadian best seller, <em>Franklin&rsquo;s Lost Ship: The Historic Discovery of HMS Erebus</em>. Joseph is committed to promoting field sciences and marine heritage.</p>",
       "slug": "joseph-frey"
@@ -36,7 +36,7 @@ export const teamMembers: TeamMember[] = [
     {
       "id": "roger-lacasse",
       "name": "Roger Lacasse",
-      "credentials": "Ph.D., M.Sc., PMP",
+      "credentials": "Ph.D., M.Sc., FRCGS",
       "role": "Technical Diving & Photogrammetry",
       "image": "/images/Roger-Lacasse.jpg",
       "homepageImage": "/team/roger-lacasse-homepage.jpg",
