@@ -32,8 +32,8 @@ export const metadata: Metadata = {
     follow: true,
   },
   icons: {
-    icon: '/icon.svg',
-    shortcut: '/icon.svg',
+    icon: [{ url: '/images/favicon.ico.webp', type: 'image/webp' }],
+    shortcut: [{ url: '/images/favicon.ico.webp', type: 'image/webp' }],
   },
 }
 
